@@ -1,1 +1,0 @@
-OK: após reiniciar a API, o pedido #1 preservou R$ 58,30, dois itens e o status Concluído.
