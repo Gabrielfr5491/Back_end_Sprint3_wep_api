@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 120" shape-rendering="crispEdges">
+<title>Fachada do Pixelrante</title>
+<defs>
+  <pattern id="tijolo" width="12" height="6" patternUnits="userSpaceOnUse"><path fill="#9c7e9e" d="M0 0h12v1H0zm5 1h1v2H5zM0 3h12v1H0zm0 1h1v2H0z"/></pattern>
+  <pattern id="piso" width="12" height="6" patternUnits="userSpaceOnUse"><path fill="#384e73" d="M0 0h6v3H0zm6 3h6v3H6z"/></pattern>
+  <pattern id="xadrez" width="6" height="6" patternUnits="userSpaceOnUse"><path fill="#e6bda0" d="M0 0h3v3H0zm3 3h3v3H3z"/></pattern>
+  <pattern id="ceara" width="10" height="9" patternUnits="userSpaceOnUse"><path fill="#d9d2e6" d="M0 0h5v9H0z"/><path fill="#8e78c4" d="M5 0h5v9H5z"/></pattern>
+</defs>
+<path fill="#11182e" d="M0 0h192v120H0z"/>
+<path fill="#1c2c50" d="M0 20h11v-5h9v14h9V17h9v14h12v64H0zm142 14h12V20h12v8h8V14h11v17h7v64h-50z"/>
+<path fill="#30446a" d="M2 31h5v3H2zm6 4h4v5H8zm5-12h3v5h-3zm3 23h3v4h-3zm155-3h3v4h-3zm8-20h3v5h-3zm6 19h3v5h-3zm-22 10h3v4h-3z"/>
+<path fill="#a7ace2" d="M12 10h2v2h-2zm19-3h1v2h-1zm126 1h2v2h-2zm24 1h1v1h-1z"/>
+<path fill="#26385c" d="M0 91h192v23H0z"/>
+<path fill="url(#piso)" d="M0 101h192v17H0z"/>
+<path fill="#526b91" d="M0 101h192v2H0zm0 12h192v2H0z"/>
+<path fill="#151e37" d="M0 117h192v3H0zM19 94h157v5H19z"/>
+<!-- Estrutura, cornija e paredes -->
+<path fill="#111932" d="M28 29h136v66H28z"/>
+<path fill="#c3a3b3" d="M32 32h128v59H32z"/>
+<path fill="url(#tijolo)" opacity=".6" d="M32 32h128v59H32z"/>
+<path fill="#655274" d="M32 85h128v8H32z"/>
+<path fill="#aa89a4" d="M32 85h128v2H32z"/>
+<path fill="#d8b6c2" d="M27 26h138v7H27z"/>
+<path fill="#755678" d="M26 31h140v3H26z"/>
+<path fill="#94728e" d="M32 34h128v6H32z"/>
+<!-- Letreiro PIXELRANTE: glifos de 5 × 7 em menta e âmbar -->
+<path fill="#182339" d="M49 10h94v18H49z"/>
+<path fill="#5c6590" d="M49 10h94v2H49zm0 16h94v2H49zm0-14h2v14h-2zm92 0h2v14h-2z"/>
+<path fill="#b6a9e2" d="M53 12h9v1h-9zm77 0h9v1h-9z"/>
+<path fill="#9cf4d4" d="M67 15h4v1h-4zM67 16h1v1h-1zM71 16h1v1h-1zM67 17h1v1h-1zM71 17h1v1h-1zM67 18h4v1h-4zM67 19h1v1h-1zM67 20h1v1h-1zM67 21h1v1h-1zM73 15h5v1h-5zM75 16h1v1h-1zM75 17h1v1h-1zM75 18h1v1h-1zM75 19h1v1h-1zM75 20h1v1h-1zM73 21h5v1h-5zM79 15h1v1h-1zM83 15h1v1h-1zM79 16h1v1h-1zM83 16h1v1h-1zM80 17h1v1h-1zM82 17h1v1h-1zM81 18h1v1h-1zM80 19h1v1h-1zM82 19h1v1h-1zM79 20h1v1h-1zM83 20h1v1h-1zM79 21h1v1h-1zM83 21h1v1h-1zM85 15h5v1h-5zM85 16h1v1h-1zM85 17h1v1h-1zM85 18h4v1h-4zM85 19h1v1h-1zM85 20h1v1h-1zM85 21h5v1h-5zM91 15h1v1h-1zM91 16h1v1h-1zM91 17h1v1h-1zM91 18h1v1h-1zM91 19h1v1h-1zM91 20h1v1h-1zM91 21h5v1h-5z"/>
+<path fill="#ffd296" d="M97 15h4v1h-4zM97 16h1v1h-1zM101 16h1v1h-1zM97 17h1v1h-1zM101 17h1v1h-1zM97 18h4v1h-4zM97 19h1v1h-1zM99 19h1v1h-1zM97 20h1v1h-1zM100 20h1v1h-1zM97 21h1v1h-1zM101 21h1v1h-1zM104 15h3v1h-3zM103 16h1v1h-1zM107 16h1v1h-1zM103 17h1v1h-1zM107 17h1v1h-1zM103 18h5v1h-5zM103 19h1v1h-1zM107 19h1v1h-1zM103 20h1v1h-1zM107 20h1v1h-1zM103 21h1v1h-1zM107 21h1v1h-1zM109 15h1v1h-1zM113 15h1v1h-1zM109 16h2v1h-2zM113 16h1v1h-1zM109 17h2v1h-2zM113 17h1v1h-1zM109 18h1v1h-1zM111 18h1v1h-1zM113 18h1v1h-1zM109 19h1v1h-1zM112 19h2v1h-2zM109 20h1v1h-1zM112 20h2v1h-2zM109 21h1v1h-1zM113 21h1v1h-1zM115 15h5v1h-5zM117 16h1v1h-1zM117 17h1v1h-1zM117 18h1v1h-1zM117 19h1v1h-1zM117 20h1v1h-1zM117 21h1v1h-1zM121 15h5v1h-5zM121 16h1v1h-1zM121 17h1v1h-1zM121 18h4v1h-4zM121 19h1v1h-1zM121 20h1v1h-1zM121 21h5v1h-5z"/>
+<path fill="#8170af" d="M56 17h5v3h-5zm75 0h5v3h-5z"/>
+<path fill="#f3b56d" d="M57 18h3v1h-3zm75 0h3v1h-3z"/>
+<!-- Janela, salão e porta -->
+<path fill="#56456f" d="M44 49h73v35H44zm79 0h25v44h-25z"/>
+<path fill="#2b3b56" d="M47 51h67v29H47zm79 0h19v40h-19z"/>
+<path fill="#9c7865" d="M47 51h67v15H47z"/>
+<path fill="#c69973" d="M48 52h65v2H48z"/>
+<path fill="#594a5d" d="M48 62h64v3H48z"/>
+<path fill="#dca582" d="M49 74h64v4H49z"/>
+<path fill="url(#xadrez)" d="M49 76h64v3H49z"/>
+<path fill="#44657c" d="M126 51h19v19h-19z"/>
+<path fill="#38516c" d="M126 72h19v16h-19z"/>
+<path fill="#9a979d" d="M128 55h14v11h-14z"/>
+<path fill="#dcb998" d="M129 55h12v2h-12z"/>
+<path fill="#e3c49d" d="M128 76h2v3h-2z"/>
+<path fill="#b67983" d="M44 81h73v3H44z"/>
+<path fill="#56456f" d="M79 50h2v32h-2z"/>
+<path fill="#eabb86" d="M60 53h1v5h3v1h-8v-1h3v-5zm38 0h1v5h3v1h-8v-1h3v-5z"/>
+<path fill="#fff1b3" d="M56 59h8v1h-8zm38 0h8v1h-8z"/>
+<path fill="#844e64" d="M55 69h9v2h-9zm17 1h5v2h-5zm16-2h7v3h-7zm10 2h9v2h-9z"/>
+<path fill="#e7bc92" d="M58 68h4v1h-4zm42 0h5v2h-5z"/>
+<path fill="#a65c6e" d="M51 70h3v4h-3zm15 0h4v4h-4zm26 0h3v4h-3z"/>
+<path fill="#f5c58f" d="M129 61h10v4h-10zm0 12h4v1h-4z"/>
+<path fill="#a7586d" d="M130 62h8v1h-8z"/>
+<path fill="#777285" d="M120 92h31v3h-31zm-2 3h35v3h-35z"/>
+<!-- Toldo -->
+<path fill="#4c3a6c" d="M34 37h124v13H34z"/>
+<path fill="#745f98" d="M34 37h124v2H34z"/>
+<path fill="url(#ceara)" d="M36 38h120v9H36z"/>
+<path fill="#bdb2d0" d="M36 46h5v2h-5zm10 0h5v2h-5zm10 0h5v2h-5zm10 0h5v2h-5zm10 0h5v2h-5zm10 0h5v2h-5zm10 0h5v2h-5zm10 0h5v2h-5zm10 0h5v2h-5zm10 0h5v2h-5zm10 0h5v2h-5zm10 0h5v2h-5z"/>
+<path fill="#6953a0" d="M41 46h5v3h-5zm10 0h5v3h-5zm10 0h5v3h-5zm10 0h5v3h-5zm10 0h5v3h-5zm10 0h5v3h-5zm10 0h5v3h-5zm10 0h5v3h-5zm10 0h5v3h-5zm10 0h5v3h-5zm10 0h5v3h-5zm10 0h5v3h-5z"/>
+<!-- Quadro da calçada e vasos -->
+<path fill="#131e37" d="M10 101h20v3H10zm148 0h21v3h-21zm-64 0h20v3H94z"/>
+<path fill="#a883a6" d="M98 84h12v13h2v5h-3v-3h-10v3h-3v-5h2z"/>
+<path fill="#213556" d="M99 85h10v12H99z"/>
+<path fill="#bcebd9" d="M101 87h6v1h-6zm0 3h4v1h-4zm0 3h5v1h-5z"/>
+<path fill="#675d88" d="M13 91h14v4h-1v6H14v-6h-1zm147 0h14v4h-1v6h-12v-6h-1z"/>
+<path fill="#b39bc3" d="M13 91h14v3H13zm147 0h14v3h-14z"/>
+<path fill="#4a797e" d="M12 85h4v-4h3v4h3v-6h3v5h3v3h-4v4h-9v-3h-3zm147 0h4v-4h3v4h3v-6h3v5h3v3h-4v4h-9v-3h-3z"/>
+<path fill="#71a995" d="M16 83h2v4h-2zm7-3h2v5h-2zm140 3h2v4h-2zm7-3h2v5h-2z"/>
+<path fill="#bb8f95" d="M34 58h5v6h-5zm118 0h5v6h-5z"/>
+<path fill="#ffe0a0" d="M35 59h3v4h-3zm118 0h3v4h-3z"/>
+</svg>

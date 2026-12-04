@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Escolha seu lanche e sua bebida e faça o pedido no Pixelrante.">
+  <meta name="theme-color" content="#10162b">
+  <title>Pixelrante | Lanches &amp; Bebidas</title>
+  <link rel="icon" href="marca.svg?v=pixelrante-1" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="estilo.css?v=pixelrante-1">
+  <link rel="stylesheet" href="loja-layout.css?v=pixelrante-1">
+  <link rel="stylesheet" href="carrossel.css?v=pixelrante-1">
+  <script defer src="carrinho.js?v=pixelrante-1"></script>
+  <script defer src="loja.js?v=pixelrante-1"></script>
+  <script defer src="carrossel.js?v=pixelrante-1"></script>
+</head>
+<body class="vitrine">
+<a class="visually-hidden-focusable skip-link" href="#cardapio">Pular para o cardápio</a>
+<header class="topo" id="inicio">
+  <div class="container masthead">
+    <a class="marca" href="./"><img src="marca.svg?v=pixelrante-1" alt="" width="40" height="40"><span>PIXEL<b>RANTE</b><small>LANCHONETE</small></span></a>
+    <nav aria-label="Navegação principal" class="links-topo">
+      <a class="d-none d-md-inline-flex nav-link" href="#cardapio"><span class="sprite-icone ic-espetado" aria-hidden="true"></span>Cardápio</a>
+      <a class="botao-contorno link-carrinho" id="atalho-carrinho" aria-label="Carrinho, 0 itens" href="checkout.html"><span class="sprite-icone ic-carrinho" aria-hidden="true"></span><span class="texto-carrinho">Carrinho</span><span id="contagem-carrinho" class="contagem-carrinho" aria-hidden="true" hidden>0</span></a>
+      <a class="botao-contorno nav-perfil" href="perfil.html"><span class="sprite-icone ic-perfil" aria-hidden="true"></span>Minha conta</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section id="vitrine-carrossel" class="container abertura vitrine-carrossel" aria-labelledby="hero-title" aria-roledescription="carrossel">
+    <h1 id="hero-title" class="visually-hidden">Pixelrante: Chapa acesa. Noite boa.</h1>
+    <div id="vitrine-paineis">
+      <article class="hero vitrine-slide" aria-roledescription="slide" aria-label="1 de 3: Pixelrante" data-legenda="Pixelrante">
+        <div class="hero-texto">
+          <div class="sobretitulo"><span class="sprite-icone ic-chama" aria-hidden="true"></span> PEDIDOS NO BALCÃO</div>
+          <h2 class="vitrine-slide-titulo">Chapa acesa.<br><em>Noite boa.</em></h2>
+          <p>Lanches na chapa e bebidas geladas. Monte seu pedido e mande direto para o balcão.</p>
+          <a class="botao-primario" href="#cardapio" data-vitrine-filtro="Todos"><span class="sprite-icone ic-campainha" aria-hidden="true"></span>Ver cardápio</a>
+        </div>
+        <figure class="hero-arte">
+          <img src="arte/lanchonete.svg?v=pixelrante-1" alt="Fachada do Pixelrante à noite, com toldo listrado e letreiro iluminado em pixel art." width="192" height="120" fetchpriority="high">
+          <figcaption><span><i class="sprite-icone ic-estrela" aria-hidden="true"></i> PIXELRANTE</span><span>LANCHES &amp; BEBIDAS</span></figcaption>
+        </figure>
+      </article>
+      <article class="hero vitrine-slide" aria-roledescription="slide" aria-label="2 de 3: Lanches" data-legenda="Lanches" hidden>
+        <div class="hero-texto">
+          <div class="sobretitulo"><span class="sprite-icone ic-chapa" aria-hidden="true"></span> DA CHAPA AO PÃO</div>
+          <h2 class="vitrine-slide-titulo">Na chapa.<br><em>No capricho.</em></h2>
+          <p>Smash da casa, frango crocante ou Caprese? Escolha seu favorito.</p>
+          <a class="botao-primario" href="#cardapio" data-vitrine-filtro="Lanche"><span class="sprite-icone ic-campainha" aria-hidden="true"></span>Ver lanches</a>
+        </div>
+        <figure class="hero-arte">
+          <img src="arte/carrossel/chapa.svg" alt="Dois sanduíches em uma bandeja quadriculada, ilustrados em pixel art." width="192" height="120">
+          <figcaption><span><i class="sprite-icone ic-chapa" aria-hidden="true"></i> DA COZINHA</span><span>LANCHES</span></figcaption>
+        </figure>
+      </article>
+      <article class="hero vitrine-slide" aria-roledescription="slide" aria-label="3 de 3: Bebidas" data-legenda="Bebidas" hidden>
+        <div class="hero-texto">
+          <div class="sobretitulo"><span class="sprite-icone ic-copo-gelo" aria-hidden="true"></span> PRA ACOMPANHAR</div>
+          <h2 class="vitrine-slide-titulo">Pede junto.<br><em>Bebe gelado.</em></h2>
+          <p>Limonada, guaraná ou chá de pêssego. Complete o pedido com sua bebida.</p>
+          <a class="botao-primario" href="#cardapio" data-vitrine-filtro="Bebida"><span class="sprite-icone ic-campainha" aria-hidden="true"></span>Ver bebidas</a>
+        </div>
+        <figure class="hero-arte">
+          <img src="arte/carrossel/bebidas.svg" alt="Limonada, refrigerante e chá dispostos em um balcão, em pixel art." width="192" height="120">
+          <figcaption><span><i class="sprite-icone ic-copo-gelo" aria-hidden="true"></i> DO BALCÃO</span><span>BEBIDAS</span></figcaption>
+        </figure>
+      </article>
+    </div>
+    <div class="vitrine-carrossel-controles" data-vitrine-controles hidden>
+      <button type="button" class="botao-contorno vitrine-seta vitrine-seta-anterior" aria-label="Destaque anterior" aria-controls="vitrine-paineis" data-vitrine-direcao="-1"></button>
+      <div class="vitrine-carrossel-paginas" role="group" aria-label="Escolher destaque">
+        <button type="button" class="botao-contorno vitrine-pagina" data-vitrine-pagina="0" aria-label="1: Pixelrante" aria-current="true" aria-controls="vitrine-paineis"><span aria-hidden="true">1</span></button>
+        <button type="button" class="botao-contorno vitrine-pagina" data-vitrine-pagina="1" aria-label="2: Lanches" aria-controls="vitrine-paineis"><span aria-hidden="true">2</span></button>
+        <button type="button" class="botao-contorno vitrine-pagina" data-vitrine-pagina="2" aria-label="3: Bebidas" aria-controls="vitrine-paineis"><span aria-hidden="true">3</span></button>
+      </div>
+      <button type="button" class="botao-contorno vitrine-seta vitrine-seta-proxima" aria-label="Próximo destaque" aria-controls="vitrine-paineis" data-vitrine-direcao="1"></button>
+    </div>
+    <p data-vitrine-aviso class="visually-hidden" aria-live="polite" aria-atomic="true"></p>
+  </section>
+
+  <section id="cardapio" class="container secao cardapio-painel" aria-labelledby="cardapio-titulo">
+      <div class="secao-cabecalho">
+        <div>
+          <p class="sobretitulo mb-2"><span class="sprite-icone ic-espetado" aria-hidden="true"></span> DIRETO DA CHAPA</p>
+          <h2 id="cardapio-titulo">Cardápio</h2>
+        </div>
+        <div id="filtros" class="filtros" role="group" aria-label="Filtrar por categoria">
+          <button type="button" data-filtro="Todos" aria-pressed="true"><span class="sprite-icone ic-bandeja-dupla" aria-hidden="true"></span>Todos</button>
+          <button type="button" data-filtro="Lanche" aria-pressed="false"><span class="sprite-icone ic-chapa" aria-hidden="true"></span>Lanches</button>
+          <button type="button" data-filtro="Bebida" aria-pressed="false"><span class="sprite-icone ic-copo-gelo" aria-hidden="true"></span>Bebidas</button>
+        </div>
+      </div>
+      <p id="aviso-cardapio" role="status">Carregando cardápio…</p>
+      <div id="produtos" class="grade-cardapio"></div>
+      <p id="status-cardapio" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></p>
+      <p id="erro-carrinho" class="erro mb-0" role="alert" hidden></p>
+  </section>
+</main>
+<footer class="rodape rodape-loja">
+  <div class="container rodape-interno">
+    <a class="marca" href="#inicio"><img src="marca.svg?v=pixelrante-1" alt="" width="32" height="32"><span>PIXEL<b>RANTE</b><small>LANCHONETE</small></span></a>
+    <nav aria-label="Links do rodapé">
+      <a href="#cardapio">Ver o cardápio</a>
+      <a href="painel.html" aria-label="Painel da loja"><span class="sprite-icone ic-caixa" aria-hidden="true"></span>Acesso da equipe</a>
+      <a href="#inicio"><span class="sprite-icone ic-voltar" aria-hidden="true"></span>Voltar ao topo</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

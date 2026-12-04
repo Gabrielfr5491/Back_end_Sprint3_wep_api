@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10162b">
+  <title>Painel da loja | Pixelrante</title>
+  <link rel="icon" href="marca.svg?v=pixelrante-1" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="estilo.css?v=pixelrante-1">
+  <script defer src="painel.js?v=pixelrante-1"></script>
+</head>
+<body>
+<header class="topo">
+  <div class="container masthead">
+    <a class="marca" href="./"><img src="marca.svg?v=pixelrante-1" alt="" width="40" height="40"><span>PIXEL<b>RANTE</b><small>LANCHONETE</small></span></a>
+    <nav aria-label="Navegação"><a class="botao-contorno" href="./"><span class="sprite-icone ic-loja" aria-hidden="true"></span>Voltar à vitrine</a></nav>
+  </div>
+</header>
+<main class="container py-4">
+  <p class="sobretitulo"><span class="sprite-icone ic-loja" aria-hidden="true"></span> ACESSO DA EQUIPE</p>
+  <h1 class="painel-titulo mb-3">Painel da loja</h1>
+  <p id="aviso" role="status" aria-live="polite"></p>
+  <section id="login" class="painel-card" style="max-width:430px" aria-labelledby="login-titulo">
+    <h2 id="login-titulo"><span class="sprite-icone ic-chave" aria-hidden="true"></span>Entrar</h2>
+    <p class="text-secondary">Entre para gerenciar o cardápio e acompanhar os pedidos.</p>
+    <form id="form-login">
+      <label class="form-label" for="usuario">Usuário</label>
+      <input class="form-control mb-3" id="usuario" name="username" autocomplete="username" maxlength="100" required>
+      <label class="form-label" for="senha">Senha</label>
+      <input class="form-control mb-3" id="senha" name="password" type="password" autocomplete="current-password" maxlength="200" required>
+      <button class="botao-primario" type="submit">Entrar no painel</button>
+    </form>
+  </section>
+  <div id="gestao" hidden>
+    <div class="d-flex gap-2 flex-wrap justify-content-between mb-3">
+      <nav class="d-flex flex-wrap gap-2" aria-label="Seções do painel">
+        <a href="#catalogo" class="botao-contorno"><span class="sprite-icone ic-cardapio" aria-hidden="true"></span>Cardápio</a>
+        <a href="#historico" class="botao-contorno"><span class="sprite-icone ic-ticket" aria-hidden="true"></span>Pedidos</a>
+      </nav>
+      <button class="botao-contorno" id="sair" type="button">Sair</button>
+    </div>
+    <section id="catalogo" aria-labelledby="titulo-catalogo" class="painel-card mb-4">
+      <div class="d-flex justify-content-between flex-wrap gap-2 align-items-center mb-3">
+        <div><h2 id="titulo-catalogo" class="mb-1">Produtos do cardápio</h2><p class="text-secondary mb-0">Cadastre lanches e bebidas ou altere a disponibilidade.</p></div>
+        <button class="botao-contorno" id="novo" type="button">Limpar formulário</button>
+      </div>
+      <form id="form-produto" class="row g-3 align-items-end mb-4">
+        <div class="col-md-4"><label class="form-label" for="nome">Nome</label><input id="nome" class="form-control" maxlength="80" required></div>
+        <div class="col-md-3"><label class="form-label" for="categoria">Categoria</label><div class="select-sprite"><select id="categoria" class="form-select"><option>Lanche</option><option>Bebida</option></select></div></div>
+        <div class="col-md-2"><label class="form-label" for="preco">Preço (R$)</label><input id="preco" class="form-control" type="number" min="0.01" max="9999.99" step="0.01" inputmode="decimal" required></div>
+        <div class="col-md-3"><div class="form-check"><input class="form-check-input" id="ativo" type="checkbox" checked><label for="ativo" class="form-check-label">Disponível na vitrine</label></div></div>
+        <div class="col-12"><label class="form-label" for="descricao">Descrição</label><input id="descricao" class="form-control" maxlength="240"></div>
+        <div class="col-12"><button id="salvar-produto" class="botao-primario" type="submit">Cadastrar produto</button></div>
+      </form>
+      <div class="table-responsive">
+        <table class="table table-hover align-middle mb-0">
+          <caption class="visually-hidden">Produtos cadastrados</caption>
+          <thead><tr><th scope="col">Nome</th><th scope="col">Categoria</th><th scope="col">Preço</th><th scope="col">Disponível</th><th scope="col">Ações</th></tr></thead>
+          <tbody id="produtos"></tbody>
+        </table>
+      </div>
+    </section>
+    <section id="historico" aria-labelledby="titulo-pedidos" class="painel-card mb-4">
+      <div class="d-flex justify-content-between flex-wrap gap-2 align-items-center mb-3">
+        <div><h2 id="titulo-pedidos" class="mb-1">Histórico de pedidos</h2><p class="text-secondary mb-0">Veja os itens e acompanhe o preparo.</p></div>
+        <button class="botao-contorno" id="atualizar-pedidos" type="button"><span class="sprite-icone ic-atualizar" aria-hidden="true"></span>Atualizar pedidos</button>
+      </div>
+      <div class="table-responsive">
+        <table class="table table-hover align-middle">
+          <caption class="visually-hidden">Pedidos registrados</caption>
+          <thead><tr><th scope="col">Pedido</th><th scope="col">Data</th><th scope="col">Itens</th><th scope="col">Total</th><th scope="col">Status</th><th scope="col">Ações</th></tr></thead>
+          <tbody id="pedidos"></tbody>
+        </table>
+      </div>
+      <div class="d-flex align-items-center gap-2">
+        <button class="botao-contorno" id="anterior" type="button" disabled>Anterior</button>
+        <span id="pagina" aria-live="polite">Página 1</span>
+        <button class="botao-contorno" id="proxima" type="button" disabled>Próxima</button>
+      </div>
+    </section>
+  </div>
+</main>
+<footer class="container rodape"><a href="./"><strong>PIXELRANTE</strong> · Voltar à lanchonete</a></footer>
+</body>
+</html>

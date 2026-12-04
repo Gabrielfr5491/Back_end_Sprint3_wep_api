@@ -18,3 +18,5 @@
 *.sqlite3
 *.dump
 *.bak
+
+.env.local.*

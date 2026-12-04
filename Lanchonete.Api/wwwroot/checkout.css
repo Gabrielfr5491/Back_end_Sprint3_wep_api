@@ -1,0 +1,40 @@
+.checkout-main{padding-top:clamp(1.35rem,3vw,2.55rem);padding-bottom:clamp(2rem,5vw,3.75rem)}
+.checkout-etapas{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem;color:var(--suave);font-size:.79rem;margin-bottom:1.15rem}
+.checkout-etapas a,.checkout-etapas [aria-current]{display:inline-flex;align-items:center;gap:.33rem}
+.checkout-etapas a:hover,.checkout-link:hover{text-decoration:underline}
+.checkout-etapas [aria-current]{color:var(--menta)}
+.checkout-abertura{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-bottom:1.28rem}
+.checkout-abertura h1{font:700 clamp(2.1rem,5.5vw,4.15rem)/.94 var(--pixel);color:var(--tinta);margin:0 0 .48rem}
+.checkout-abertura p:not(.sobretitulo),.checkout-painel p:not(.sobretitulo){color:var(--suave);font-size:.86rem}
+.checkout-abertura p:last-child,.checkout-painel p:last-child{margin-bottom:0}
+.checkout-abertura .sobretitulo,.checkout-painel .sobretitulo{margin-bottom:.43rem}
+.checkout-arte{image-rendering:pixelated;object-fit:contain;flex:0 0 auto;margin-right:clamp(0rem,4vw,3.5rem)}
+.checkout-grid{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(17rem,1fr);gap:1rem;align-items:start}
+.checkout-lateral{display:grid;gap:.75rem;min-width:0}
+.checkout-painel{min-width:0;border:8px solid transparent;border-image:url("arte/ui/moldura.svg") 6 fill stretch;padding:clamp(.7rem,2.3vw,1.25rem);overflow-wrap:anywhere}
+.checkout-painel h2{font:700 clamp(1.33rem,3vw,2.05rem)/1.08 var(--pixel);margin:0 0 .43rem}
+.checkout-painel-cabecalho{display:flex;justify-content:space-between;align-items:end;gap:.5rem}
+.checkout-painel-cabecalho h2{margin-bottom:0}
+.checkout-conta .checkout-link{display:inline-block;color:var(--menta);font-size:.82rem;font-weight:750}
+.checkout-status:empty{padding:0;margin:0;border:0}
+.checkout-status{border-left:3px solid var(--menta);padding:.55rem .7rem;background:var(--painel);font-size:.86rem;margin:0 0 .7rem}
+.checkout-resumo .checkout-status.erro{color:#ffc0c7;border-color:#ee8e9f}
+.checkout-subtotal{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.33rem;padding:.63rem 0;color:var(--tinta);font-weight:700}
+.checkout-subtotal strong{color:var(--mel);font:700 1.37rem/1 var(--pixel);white-space:nowrap}
+.checkout-itens{margin:.7rem 0 0;padding:0;list-style:none}
+.checkout-item{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.44rem .7rem;padding:.58rem 0;border-top:1px dashed var(--borda)}
+.checkout-item-nome{display:block;font-size:.93rem;font-weight:800}
+.checkout-item-detalhe{display:block;color:var(--suave);font-size:.76rem}
+.checkout-item-indisponivel{color:#ffc0c7}
+.checkout-item-acoes{display:flex;align-items:center;justify-content:flex-end;gap:.22rem}
+.checkout-item-acoes .botao-contorno{min-height:30px;padding:.02rem .21rem;font-size:.73rem}
+.checkout-item-acoes .sprite-icone{width:.77rem;height:.77rem}
+.checkout-item-subtotal{grid-column:2;justify-self:end;color:var(--mel);font:700 1.02rem/1 var(--pixel);white-space:nowrap}
+.checkout-lista-status{margin:.74rem 0;color:var(--suave)}
+.checkout-lista-status p{margin-bottom:.52rem}
+.checkout-voltar{padding-top:.72rem;margin-top:.7rem;border-top:1px dashed var(--borda)}
+.checkout-recibo{max-width:46rem}
+.checkout-recibo .checkout-subtotal{border-top:1px dashed var(--borda);margin:1rem 0}
+.checkout-recibo-aviso{border-left:3px solid var(--mel);padding-left:.52rem}
+@media(max-width:767px){.checkout-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.checkout-arte{width:56px;height:auto;margin-right:0}.checkout-etapas{margin-bottom:.9rem}.checkout-abertura{margin-bottom:.88rem}}

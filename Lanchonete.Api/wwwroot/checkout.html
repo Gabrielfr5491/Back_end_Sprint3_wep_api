@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Revise sua comanda e envie seu pedido ao Pixelrante.">
+  <meta name="theme-color" content="#10162b">
+  <title>Finalizar pedido | Pixelrante</title>
+  <link rel="icon" href="marca.svg?v=pixelrante-1" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="estilo.css?v=pixelrante-1">
+  <link rel="stylesheet" href="checkout.css?v=pixelrante-1">
+  <script defer src="carrinho.js?v=pixelrante-1"></script>
+  <script defer src="checkout.js?v=pixelrante-1"></script>
+</head>
+<body class="checkout">
+<a class="visually-hidden-focusable skip-link" href="#checkout-titulo">Pular para o pedido</a>
+<header class="topo">
+  <div class="container masthead">
+    <a class="marca" href="./"><img src="marca.svg?v=pixelrante-1" alt="" width="40" height="40"><span>Pixel<b>rante</b><small>LANCHONETE</small></span></a>
+    <nav aria-label="Navegação principal" class="links-topo">
+      <a class="nav-link d-none d-md-inline-flex" href="./#cardapio">Cardápio</a>
+      <a class="botao-contorno" href="perfil.html?voltar=checkout"><span class="sprite-icone ic-chave" aria-hidden="true"></span>Minha conta</a>
+    </nav>
+  </div>
+</header>
+<main class="container checkout-main">
+  <nav class="checkout-etapas" aria-label="Etapas do pedido">
+    <a href="./#cardapio"><span class="sprite-icone ic-cardapio" aria-hidden="true"></span>Cardápio</a>
+    <span aria-hidden="true">›</span>
+    <span aria-current="page"><span class="sprite-icone ic-ticket" aria-hidden="true"></span>Finalização</span>
+  </nav>
+  <div class="checkout-abertura">
+    <div>
+      <p class="sobretitulo"><span class="sprite-icone ic-ticket" aria-hidden="true"></span> ÚLTIMO PASSO</p>
+      <h1 id="checkout-titulo">Finalizar pedido</h1>
+      <p>Confira sua comanda antes de enviar o pedido ao balcão.</p>
+    </div>
+    <img src="arte/ui/comanda.svg" alt="" width="90" height="75" class="checkout-arte">
+  </div>
+
+  <div id="checkout-revisao" class="checkout-grid">
+    <section class="checkout-painel checkout-comanda" aria-labelledby="checkout-itens-titulo">
+      <div class="checkout-painel-cabecalho">
+        <div>
+          <p class="sobretitulo"><span class="sprite-icone ic-bandeja" aria-hidden="true"></span> ITENS DO PEDIDO</p>
+          <h2 id="checkout-itens-titulo" tabindex="-1">Sua comanda</h2>
+        </div>
+        <span class="selo" id="checkout-quantidade">0 itens</span>
+      </div>
+      <ul class="checkout-itens" id="checkout-itens"></ul>
+      <div id="checkout-lista-status" class="checkout-lista-status">
+        <p id="checkout-lista-mensagem">Carregando sua comanda…</p>
+        <button id="checkout-tentar" type="button" class="botao-contorno" hidden>Tentar novamente</button>
+      </div>
+      <div class="checkout-voltar"><a class="botao-contorno" href="./#cardapio">Voltar ao cardápio</a></div>
+    </section>
+
+    <aside class="checkout-lateral" aria-label="Identificação e resumo do pedido">
+      <section class="checkout-painel checkout-conta" aria-labelledby="checkout-conta-titulo">
+        <p class="sobretitulo"><span class="sprite-icone ic-chave" aria-hidden="true"></span> PERFIL</p>
+        <h2 id="checkout-conta-titulo">Consultando perfil</h2>
+        <p id="checkout-conta-mensagem">Um perfil não é obrigatório para finalizar.</p>
+        <a class="checkout-link" id="checkout-conta-link" href="perfil.html?voltar=checkout">Entrar ou criar perfil</a>
+      </section>
+      <section class="checkout-painel checkout-resumo" aria-labelledby="checkout-resumo-titulo">
+        <p class="sobretitulo"><span class="sprite-icone ic-ticket" aria-hidden="true"></span> FECHAMENTO</p>
+        <h2 id="checkout-resumo-titulo">Resumo</h2>
+        <div class="checkout-subtotal">
+          <span>Subtotal</span><strong id="checkout-total">R$ 0,00</strong>
+        </div>
+        <p>Os valores são conferidos pelo balcão na confirmação.</p>
+        <p id="checkout-status" class="checkout-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        <button id="confirmar-pedido" class="botao-primario w-100" type="button" disabled>Confirmar pedido <span class="sprite-icone ic-seta" aria-hidden="true"></span></button>
+      </section>
+    </aside>
+  </div>
+
+  <section class="checkout-painel checkout-recibo" id="checkout-recibo" aria-labelledby="checkout-recibo-titulo" hidden>
+    <p class="sobretitulo"><span class="sprite-icone ic-check" aria-hidden="true"></span> PEDIDO CONFIRMADO</p>
+    <h2 id="checkout-recibo-titulo" tabindex="-1">Pedido recebido!</h2>
+    <p id="checkout-pedido-numero"></p>
+    <ul class="checkout-itens" id="checkout-recibo-itens"></ul>
+    <div class="checkout-subtotal">
+      <span>Total confirmado</span><strong id="checkout-recibo-total"></strong>
+    </div>
+    <p id="checkout-recibo-aviso" class="checkout-recibo-aviso" hidden></p>
+    <a class="botao-contorno" href="./#cardapio">Voltar ao cardápio</a>
+  </section>
+  <noscript>Ative o JavaScript para consultar e enviar sua comanda.</noscript>
+</main>
+<footer class="container rodape"><a href="./"><strong>Pixelrante</strong> · Voltar à lanchonete</a></footer>
+</body>
+</html>

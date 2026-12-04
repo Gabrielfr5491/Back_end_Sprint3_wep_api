@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10162b">
+  <title>Minha conta | Pixelrante</title>
+  <link rel="icon" href="marca.svg?v=pixelrante-1" type="image/svg+xml">
+  <link rel="stylesheet" href="vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="estilo.css?v=pixelrante-1">
+  <link rel="stylesheet" href="perfil.css?v=pixelrante-1">
+  <script defer src="perfil.js?v=pixelrante-1"></script>
+</head>
+<body>
+<a class="visually-hidden-focusable skip-link" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="container masthead">
+    <a class="marca" href="./"><img src="marca.svg?v=pixelrante-1" alt="" width="40" height="40"><span>PIXEL<b>RANTE</b><small>LANCHONETE</small></span></a>
+    <nav aria-label="Navegação"><a class="botao-contorno voltar-site" href="./#cardapio"><span class="sprite-icone ic-cardapio" aria-hidden="true"></span>Voltar à vitrine</a></nav>
+  </div>
+</header>
+<main id="conteudo" class="container perfil-conteudo">
+  <div class="perfil-intro">
+    <p class="sobretitulo"><span class="sprite-icone ic-comanda-perfil" aria-hidden="true"></span> ESPAÇO DO CLIENTE</p>
+    <h1 class="painel-titulo">Minha conta</h1>
+    <p class="text-secondary">Entre para acompanhar seus pedidos do Pixelrante.</p>
+    <a id="voltar-checkout" class="botao-contorno" href="checkout.html" hidden>Voltar para finalizar</a>
+  </div>
+
+  <div id="aviso-perfil" class="perfil-aviso" role="status" aria-live="polite">Verificando sua sessão…</div>
+
+  <section id="acesso" class="painel-card perfil-acesso" aria-labelledby="acesso-titulo" hidden>
+    <div class="perfil-painel-topo">
+      <h2 id="acesso-titulo">Entrar</h2>
+      <div class="perfil-modos" role="group" aria-label="Acesso à conta">
+        <button class="botao-contorno" type="button" id="mostrar-entrar" aria-pressed="true">Entrar</button>
+        <button class="botao-contorno" type="button" id="mostrar-criar" aria-pressed="false">Criar perfil</button>
+      </div>
+    </div>
+    <form id="form-entrar">
+      <div class="mb-3"><label class="form-label" for="login-email">E-mail</label><input class="form-control" id="login-email" name="email" type="email" autocomplete="username" maxlength="254" required></div>
+      <div class="mb-3"><label class="form-label" for="login-senha">Senha</label><input class="form-control" id="login-senha" name="senha" type="password" autocomplete="current-password" maxlength="128" required></div>
+      <button class="botao-primario" type="submit"><span class="sprite-icone ic-chave" aria-hidden="true"></span>Entrar na minha conta</button>
+    </form>
+    <form id="form-criar" hidden>
+      <div class="mb-3"><label class="form-label" for="novo-nome">Nome</label><input class="form-control" id="novo-nome" name="nome" autocomplete="name" minlength="2" maxlength="80" required></div>
+      <div class="mb-3"><label class="form-label" for="novo-email">E-mail</label><input class="form-control" id="novo-email" name="email" type="email" autocomplete="username" maxlength="254" required></div>
+      <div class="mb-3"><label class="form-label" for="nova-senha">Senha</label><input class="form-control" id="nova-senha" name="senha" type="password" autocomplete="new-password" minlength="8" maxlength="128" aria-describedby="dica-senha" required><small class="text-secondary d-block mt-1" id="dica-senha">Pelo menos 8 caracteres.</small></div>
+      <button class="botao-primario" type="submit"><span class="sprite-icone ic-chave" aria-hidden="true"></span>Criar minha conta</button>
+    </form>
+  </section>
+
+  <div id="conta" class="perfil-grade" hidden>
+    <section class="painel-card perfil-dados" aria-labelledby="dados-titulo">
+      <h2 id="dados-titulo">Seu perfil</h2>
+      <dl class="perfil-campos">
+        <dt>Nome</dt><dd id="conta-nome"></dd>
+        <dt>E-mail</dt><dd id="conta-email"></dd>
+      </dl>
+      <button class="botao-contorno" type="button" id="sair">Sair da conta</button>
+    </section>
+    <section class="painel-card perfil-pedidos" aria-labelledby="historico-titulo">
+      <h2 id="historico-titulo"><span class="sprite-icone ic-comanda-perfil" aria-hidden="true"></span>Meus pedidos</h2>
+      <p id="aviso-pedidos" class="text-secondary" role="status"></p>
+      <ul id="historico" class="historico-lista"></ul>
+      <nav class="historico-controles" aria-label="Páginas dos pedidos" id="historico-controles" hidden>
+        <button type="button" class="botao-contorno" id="pedidos-anterior">Anterior</button>
+        <span id="pedidos-pagina"></span>
+        <button type="button" class="botao-contorno" id="pedidos-proxima">Próxima</button>
+      </nav>
+    </section>
+  </div>
+</main>
+<footer class="container rodape"><a href="./"><strong>PIXELRANTE</strong> · Voltar à lanchonete</a></footer>
+</body>
+</html>

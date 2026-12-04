@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>Pixelrante</title>
+  <desc>Monograma P em pixel art com o miolo em camadas de lanche.</desc>
+  <path fill="#2c2445" d="M4 1h17v2h4v2h3v3h2v10h-2v3h-4v2H13v8H4v-2H2V4h2z"/>
+  <path fill="#6a5c9b" d="M4 5h2V3h15v2h4v3h2v3h2v6h-2v3h-4v2H12v8H4z"/>
+  <path fill="#19283b" d="M6 6h2V4h13v2h3v3h2v8h-2v3H11v8H6z"/>
+  <path fill="#82e7cc" d="M7 6h13v2H11v17H7zm4 11h12v-2h2v4h-2v2H11z"/>
+  <path fill="#c2ffe4" d="M7 6h12v1H8v16H7z"/>
+  <path fill="#ffbd77" d="M13 9h2V8h6v1h2v3H13z"/>
+  <path fill="#ffdf9c" d="M16 9h2v1h-2zm4 1h1v1h-1z"/>
+  <path fill="#d66e67" d="M13 13h10v2H13z"/>
+  <path fill="#f3bd70" d="M14 15h8v1h-8z"/>
+  <path fill="#6a5c9b" d="M26 24h3v3h-3z"/>
+  <path fill="#ffd88a" d="M25 25h2v2h2v1h-2v2h-2v-2h-2v-1h2z"/>
+</svg>
